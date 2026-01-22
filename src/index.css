@@ -1,0 +1,15 @@
+:root {
+ 
+  --subtext-color: #ABB2BF;
+  --primary-color: #C778DD;
+  --background-color: #242424;
+}
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body{
+  background: var(--background-color);
+  font-family: 'Fira Code';
+}

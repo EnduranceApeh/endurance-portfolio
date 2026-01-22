@@ -1,0 +1,21 @@
+header{
+  display: flex;
+  justify-content: space-between;
+ width: 1024px;
+ margin: 0 auto;
+}
+.logo{
+  height: 21px;
+  width: 111px;
+}
+.nav-links{
+  display: flex;
+  gap: 30px;
+}
+.link{
+  color: #ABB2BF;
+  font-size: 16px;
+}
+.hashtag{
+  color: #C778DD;
+}
